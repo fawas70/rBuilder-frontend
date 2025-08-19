@@ -1,0 +1,23 @@
+#bg1{
+    background-image:url("https://www.japantimes.co.jp/uploads/imported_images/uploads/2022/09/np_file_182607.jpeg") ;
+height: 600px;
+width: 100%;
+background-size: cover;
+background-attachment: fixed;
+background-position: top;
+
+
+}  
+.innerBox{
+    background-color: rgba(245,245,220,0.441);
+}
+#bg2{
+    background-image:url("https://cdn.pixabay.com/photo/2024/06/28/07/14/interview-8858772_1280.jpg") ;
+height: 600px;
+width: 100%;
+background-size: cover;
+background-attachment: fixed;
+background-position: top;
+
+
+}  
